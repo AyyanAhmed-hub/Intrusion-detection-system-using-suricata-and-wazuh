@@ -3,7 +3,15 @@
 ![Status: Completed](https://img.shields.io/badge/Status-Completed-success)
 ![Course: Computer Networks](https://img.shields.io/badge/Course-Computer_Networks-blue)
 
-Welcome to the repository for the **Computer Networks** project completed by **Group 2**. This repository serves as a centralized location for all project deliverables, including the documentation, presentation slides, and a multimedia demonstration.
+Welcome to the repository for the **Computer Networks** project. This repository serves as a centralized location for all project deliverables, including the documentation, presentation slides, and a multimedia demonstration.
+
+## 📖 Project Description
+
+**Title: Security Operations Center (SOC) Simulation using Suricata and Wazuh**
+
+This project demonstrates a small-scale Security Operations Center (SOC) simulation. The primary objective is to detect and analyze common network attacks using **Suricata** as an Intrusion Detection System (IDS) and **Wazuh** for Security Information and Event Management (SIEM). 
+
+An attack machine (Kali Linux) is used to generate malicious traffic, while an Ubuntu Server hosts services and monitoring tools. Suricata detects the attacks at the network level, and Wazuh correlates and visualizes the alerts through custom rules. The simulation covers attacks like DDoS, Port Scanning, SSH Brute Force, IP Spoofing, and Malware Downloads.
 
 ---
 
